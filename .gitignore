@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# TypeScript / Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Rust
+target/
+*.rs.bk
+rust_ttt_toy_concept
+
+# Model weights & local caches
+*.safetensors
+*.bin
+*.gguf
+*.pth
+*.ckpt
+*.pt
+checkpoints/
+weights/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.swp
