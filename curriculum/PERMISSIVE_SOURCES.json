@@ -1,0 +1,149 @@
+{
+  "schema": "zen8_permissive_sources/v1",
+  "license_policy": {
+    "allowed_licenses": ["cc-by-4.0", "apache-2.0", "mit"],
+    "excluded_licenses": ["cc-by-sa-4.0", "gpl", "agpl", "nc", "unknown", "proprietary"],
+    "notes": "100% permissive public HuggingFace datasets only. Zero ShareAlike (CC-BY-SA) and zero unknown-license corpora."
+  },
+  "total_sources": 11,
+  "total_indexed_rows": 11893899,
+  "sources": [
+    {
+      "repo_id": "nvidia/OpenCodeReasoning",
+      "track": "competitive_code",
+      "role": "Hard competitive coding and algorithmic reasoning",
+      "license": "cc-by-4.0",
+      "commit_sha": "20a1ca19c0d050fe9057fc08339d6b370ec1c67a",
+      "rows": 735255,
+      "splits": [
+        { "config": "split_0", "split": "split_0", "num_rows": 567850 },
+        { "config": "split_1", "split": "split_1", "num_rows": 167405 }
+      ]
+    },
+    {
+      "repo_id": "nvidia/OpenCodeReasoning-2",
+      "track": "competitive_code",
+      "role": "Extended competitive coding Python and C++ reasoning",
+      "license": "cc-by-4.0",
+      "commit_sha": "eadf535931451525f3e5621d0f960c240bc62fd9",
+      "rows": 2572641,
+      "splits": [
+        { "config": "train", "split": "python", "num_rows": 1398166 },
+        { "config": "train", "split": "cpp", "num_rows": 1174475 }
+      ]
+    },
+    {
+      "repo_id": "open-r1/codeforces",
+      "track": "competitive_code",
+      "role": "Codeforces problems with executable tests and difficulty ratings",
+      "license": "cc-by-4.0",
+      "commit_sha": "fbe3f6e903ee854eec2e69e9d96d0306cde59baf",
+      "rows": 36304,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 9556 },
+        { "config": "default", "split": "test", "num_rows": 468 },
+        { "config": "verifiable", "split": "train", "num_rows": 8338 },
+        { "config": "verifiable", "split": "test", "num_rows": 422 },
+        { "config": "verifiable-prompts", "split": "train", "num_rows": 16676 },
+        { "config": "verifiable-prompts", "split": "test", "num_rows": 844 }
+      ]
+    },
+    {
+      "repo_id": "newfacade/LeetCodeDataset",
+      "track": "competitive_code",
+      "role": "LeetCode algorithmic problems with unit test harnesses and dates",
+      "license": "apache-2.0",
+      "commit_sha": "215604aeed660029df7de2fea5a4d7b6ed476a08",
+      "rows": 2869,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 2641 },
+        { "config": "default", "split": "test", "num_rows": 228 }
+      ]
+    },
+    {
+      "repo_id": "deepmind/code_contests",
+      "track": "competitive_code",
+      "role": "Multi-judge competitive programming problems with tests",
+      "license": "cc-by-4.0",
+      "commit_sha": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+      "rows": 13610,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 13328 },
+        { "config": "default", "split": "test", "num_rows": 165 },
+        { "config": "default", "split": "valid", "num_rows": 117 }
+      ]
+    },
+    {
+      "repo_id": "TIGER-Lab/AceCode-87K",
+      "track": "competitive_code",
+      "role": "Verifiable Python coding problems with unit test cases",
+      "license": "mit",
+      "commit_sha": "13216309a9f6cb40b60cb1a9750071efeac414ad",
+      "rows": 87149,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 87149 }
+      ]
+    },
+    {
+      "repo_id": "nvidia/OpenScienceReasoning-2",
+      "track": "graduate_stem",
+      "role": "Graduate physics, chemistry, and biology scientific reasoning",
+      "license": "cc-by-4.0",
+      "commit_sha": "174b02c9cdf231f220765b2a1d5ece4550921894",
+      "rows": 1600812,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 1600812 }
+      ]
+    },
+    {
+      "repo_id": "nvidia/OpenMathReasoning",
+      "track": "competition_math",
+      "role": "Olympiad and competition mathematics CoT and TIR traces",
+      "license": "cc-by-4.0",
+      "commit_sha": "d3d08664755704f422af97d43a7ff0ded4bd95df",
+      "rows": 5678317,
+      "splits": [
+        { "config": "default", "split": "cot", "num_rows": 3201061 },
+        { "config": "default", "split": "tir", "num_rows": 1718466 },
+        { "config": "default", "split": "genselect", "num_rows": 565620 },
+        { "config": "default", "split": "additional_problems", "num_rows": 193170 }
+      ]
+    },
+    {
+      "repo_id": "open-r1/OpenR1-Math-220k",
+      "track": "competition_math",
+      "role": "Verified competition mathematics reasoning traces",
+      "license": "apache-2.0",
+      "commit_sha": "e4e141ec9dea9f8326f4d347be56105859b2bd68",
+      "rows": 450258,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 93733 },
+        { "config": "all", "split": "train", "num_rows": 225129 },
+        { "config": "extended", "split": "train", "num_rows": 131396 }
+      ]
+    },
+    {
+      "repo_id": "nvidia/Nemotron-RL-knowledge-mcqa",
+      "track": "knowledge_calibration",
+      "role": "Knowledge recall and calibration multiple-choice QA",
+      "license": "cc-by-4.0",
+      "commit_sha": "3454c879796f2a951a8994a6b6183444084cf207",
+      "rows": 685573,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 617020 },
+        { "config": "default", "split": "validation", "num_rows": 68553 }
+      ]
+    },
+    {
+      "repo_id": "nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1",
+      "track": "agentic_terminal",
+      "role": "Agentic terminal and CLI debugging trajectories",
+      "license": "cc-by-4.0",
+      "commit_sha": "fa49987e66b5e6aae580c4b25a72de5fe9a63b0e",
+      "rows": 31111,
+      "splits": [
+        { "config": "default", "split": "train", "num_rows": 31111 }
+      ]
+    }
+  ]
+}
